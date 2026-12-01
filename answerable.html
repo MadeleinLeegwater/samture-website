@@ -347,6 +347,19 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   </div>
 </section>
 
+<section id="film">
+  <div class="wrap">
+    <p class="eyebrow">See it at work</p>
+    <h2>Five times the same question.</h2>
+    <p class="lede">The same AI agent, the same question, five times, in the same test environment. On the left it works on the raw tables; on the right it works through Samture Answerable. Each line is a step the agent really took, replayed at the moment it happened. Press Play.</p>
+    <iframe id="film-frame" src="answerable-film.html" title="Five times the same question: an AI agent on the raw tables and through Samture Answerable" loading="lazy" style="width:100%;height:820px;border:1px solid #d9d6cc;border-radius:6px;background:#F7F5EF;margin-top:12px"></iframe>
+    <script>
+    (function(){var f=document.getElementById('film-frame');function m(){try{var h=f.contentDocument.documentElement.scrollHeight;if(h>200)f.style.height=(h+4)+'px';}catch(e){}}
+    f.addEventListener('load',function(){m();setInterval(m,1000);});window.addEventListener('resize',m);})();
+    </script>
+  </div>
+</section>
+
 <section id="compare">
   <div class="wrap">
     <p class="eyebrow">What changes compared with your platform alone</p>
