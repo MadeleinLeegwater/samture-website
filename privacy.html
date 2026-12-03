@@ -268,34 +268,36 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
       <p>This website is operated by <strong>Samture Management Consultancy FZCO</strong>, IFZA License 67098, registered in Dubai, United Arab Emirates. For anything on this page, write to <a href="mailto:operations@samture.com">operations@samture.com</a>.</p>
 
       <h2>What the site collects</h2>
-      <p>Five things happen on samture.com that involve data. Nothing else does.</p>
+      <p>Six things happen on samture.com that involve data. Nothing else does.</p>
 
       <p><strong>1. Visitor statistics.</strong> We use Plausible Analytics, which sets no cookies and builds no profile of you. It records the page visited, the referring site, and a coarse country, browser and device type, and reports those to us only as aggregate counts. There is nothing in it that identifies you, and nothing that follows you to another website.</p>
 
       <p><strong>2. The readiness assessment.</strong> If you complete the assessment on the <a href="capability-index.html"><span translate="no">Capability Index</span></a> page, you give us your name, role, organisation and email address, together with your answers to the twenty-four questions. We use these to generate your report and email it to you, and we send ourselves a copy so that we can respond sensibly if you get in touch. That copy goes to two Samture mailboxes and nowhere else.</p>
 
-      <p><strong>3. Nyra, the assistant on this site.</strong> Nyra answers questions about our work. To produce each reply, the conversation is sent to Anthropic, which runs the underlying language model. If you mention an email address during the conversation, that address and the conversation itself are emailed to the same two Samture mailboxes, because at that point you are asking us for something and we would like to answer properly. If you ask Nyra for a meeting, we generate a single-use booking link through Calendly.</p>
+      <p><strong>3. Nyra, the assistant on this site.</strong> Nyra answers questions about our work. To produce each reply, the conversation is sent to Anthropic, which runs the underlying language model. If you mention an email address during the conversation, that address and the conversation itself are emailed to the same two Samture mailboxes, because at that point you are asking us for something and we would like to answer properly. If you ask Nyra for a meeting, she points you to our <a href="book.html">booking page</a> (point 6).</p>
 
       <p><strong>4. The Academy interest form.</strong> If you leave your details on the <a href="academy.html">Academy</a> page, you give us your name and work email address, and optionally your role, your organisation and where you are based. We use them to send you two things and nothing else: the walkthrough of the working environment once it is recorded, and one message when enrolment for the first cohort opens. A copy goes to the same two Samture mailboxes, so that we can answer properly if you write back. We keep no separate mailing list: those emails are the only place your details exist, they sit under normal business email retention like any other conversation with us, and if you ask us to remove them we will.</p>
 
       <p><strong>5. Which network a visit comes from.</strong> When a page loads, our own backend looks up which organisation the network address of the visit is registered to, in the public registries of the regional internet registries. For most visitors that is simply their internet or mobile provider; for a visit from an office network it can be the name of the organisation. We keep that organisation and network name, the country of registration, the pages visited, the referring site and whether it was a phone or a computer. The network address itself is used for the lookup and then discarded; we do not store it, and we do not link any of this to a name, an email address or a conversation with Nyra.</p>
 
+      <p><strong>6. Booking a conversation.</strong> If you request a moment on the <a href="book.html">booking page</a>, you give us your name, organisation and work email address, the moment you chose and, if you wish, one line on what you would like to discuss. We use them to place a provisional appointment in Madelein's calendar, to email the same two Samture mailboxes so that someone confirms it personally, and to send you an acknowledgement. Nothing is booked automatically and nobody is invited until we confirm. Your details end up in that calendar entry and in those emails, held in Microsoft 365, and nowhere else: we keep no separate list. To show which moments are open, the page asks our backend for free and busy times only; it never sees what is in the calendar.</p>
+
       <h2>Who processes data on our behalf</h2>
       <p>We keep the list short on purpose, and it is complete:</p>
       <ul>
         <li><strong>Plausible Analytics</strong> — visitor statistics, hosted in the European Union.</li>
-        <li><strong>Modal</strong> — runs the small backend behind the assessment, Nyra and the network lookup.</li>
+        <li><strong>Modal</strong> — runs the small backend behind the assessment, Nyra, the booking page and the network lookup.</li>
         <li><strong>RIPE NCC</strong> — the regional internet registry for Europe and the Middle East, whose public registry we query with a network address to see which organisation it belongs to. For addresses outside its region it refers the question to the registry responsible. They receive the address and nothing else.</li>
         <li><strong>Anthropic</strong> — generates Nyra's replies from the conversation.</li>
-        <li><strong>Calendly</strong> — creates booking links when you ask for one.</li>
-        <li><strong>Microsoft 365</strong> — carries and stores our email.</li>
+        <li><strong>Calendly</strong> — handles a booking if you use one of the Calendly links that some of our pages still carry.</li>
+        <li><strong>Microsoft 365</strong> — carries and stores our email and our calendar.</li>
         <li><strong>GitHub Pages</strong> — serves these pages. Like any web server, it briefly processes your IP address to deliver them.</li>
       </ul>
       <p>We do not sell data, we do not share it with advertisers, and we run no advertising or tracking pixels of any kind.</p>
 
       <h2>How long we keep things</h2>
       <p>The email we send you, and our copy of it, stay in our mailboxes under normal business email retention, because they are part of a conversation with you.</p>
-      <p>To stop the assessment form and Nyra being abused, our backend keeps a few counters: how many reports, conversations and page visits there have been per day, per email address, and per visitor. The per-visitor counter is a one-way hash that mixes your network address with the date, so it cannot be turned back into an address and means nothing the next day. We do not store network addresses themselves.</p>
+      <p>To stop the forms and Nyra being abused, our backend keeps a few counters: how many reports, conversations, booking requests and page visits there have been per day, per email address, and per visitor. The per-visitor counter is a one-way hash that mixes your network address with the date, so it cannot be turned back into an address and means nothing the next day. We do not store network addresses themselves.</p>
       <p>Your conversation with Nyra is held on our backend for the length of that conversation, so that Nyra can follow what you said earlier without your browser having to send the conversation back to us each time. It is not linked to your name unless you give us one.</p>
       <p>All of this is deleted automatically after three days: long enough to enforce a daily limit and to finish a conversation, too short to amount to a record of you. If you would like yours removed sooner, ask us and we will remove it. The record of which network a visit came from (point 5) is kept for ninety days and then deleted automatically. Plausible statistics are aggregate and hold nothing that could be traced back to you.</p>
 
@@ -309,7 +311,7 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
       <p>If we add something to this site that touches your data, this page changes first. It is the reference point, not an afterthought.</p>
 
       <hr>
-      <p class="stamp">Last updated 25 November 2026.</p>
+      <p class="stamp">Last updated 3 December 2026.</p>
 
     </div>
   </div>
