@@ -338,7 +338,17 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   </div>
 </section>
 
-<section class="band-white" id="test">
+<section class="band-white" id="film">
+  <div class="wrap">
+    <p class="eyebrow">Introducing Samture Answerable</p>
+    <h2>AI answers you can account for, in a few minutes.</h2>
+    <video class="film-video" controls preload="none" playsinline poster="answerable-launch-poster.jpg" style="width:100%;display:block;border-radius:2px;border:1px solid rgba(34,184,181,.35);margin-top:18px;background:#101020">
+      <source src="answerable-launch.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section id="test">
   <div class="wrap">
     <p class="eyebrow">Step one: the agent test</p>
     <h2>What we test before your agent goes live.</h2>
@@ -350,16 +360,6 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
       <li><span>Sensitive data slipping through</span><span>We plant fictitious customers, with IDs and account numbers that look real, and check that they never appear in readable form in the evidence records or the audit report. You can run the same test with fictitious customers of your own.</span></li>
     </ul>
     <p class="note">We measured all four in our own test environment on Snowflake. At your organisation the test runs in your own environment, on your own concepts, and what it finds is yours.</p>
-  </div>
-</section>
-
-<section id="film">
-  <div class="wrap">
-    <p class="eyebrow">Introducing Samture Answerable</p>
-    <h2>AI answers you can account for, in a few minutes.</h2>
-    <video class="film-video" controls preload="none" playsinline poster="answerable-launch-poster.jpg" style="width:100%;display:block;border-radius:2px;border:1px solid rgba(34,184,181,.35);margin-top:18px;background:#101020">
-      <source src="answerable-launch.mp4" type="video/mp4">
-    </video>
   </div>
 </section>
 
@@ -502,20 +502,6 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   </div>
 </section>
 
-<section class="band-white">
-  <div class="wrap">
-    <p class="eyebrow">The first step</p>
-    <h2>A definition audit on your own query history.</h2>
-    <p class="lede">The audit runs inside your own environment, under a read role you grant. We read the query history of your data platform, such as Snowflake or Databricks, and group every query by the business concept it calculates. You see how many ways there are to calculate "active customer", "application completed" or your key board figures, which teams run them and how often, and where they depart from your policy, with a proposal for which concepts to settle first. Customer numbers, IDs and other values in a query never reach the audit report in readable form, and you can check that yourself with the privacy test that comes with it.</p>
-    <div class="cards">
-      <div class="card c-teal"><span class="k">What it asks of your team</span><p>One administrator who grants a read role on the query history, and two or three conversations of an hour with the owners of the concepts. A few weeks in all. Who at Samture sees what, and from where, is agreed in writing before we start.</p></div>
-      <div class="card c-petrol"><span class="k">What it costs</span><p>A fixed price, agreed before we start. You hear it in the first conversation.</p></div>
-      <div class="card c-seafoam"><span class="k">What you decide</span><p>Which concepts to settle first, and whether to do that with Samture Answerable. Nothing continues automatically, and what you receive is useful even if you stop there.</p></div>
-    </div>
-    <p class="note">After that, Samture Answerable in use: the register with your first core concepts, the semantic layer filled from it, the way in for your agents with an evidence record for every answer, and the register kept current when policy or regulation changes. What it asks of you then: owners approve changes in the register, your platform team reviews what it generates like any other change, and the compute runs in your own account.</p>
-  </div>
-</section>
-
 <section id="get-answerable">
   <div class="wrap">
     <p class="eyebrow">How to get Samture Answerable</p>
@@ -533,8 +519,8 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
         <span class="phase">02 · Definition audit</span>
         <h3>Your own query history, read</h3>
         <span class="meta">A few weeks · fixed price</span>
-        <p>Inside your own environment, under a read role you grant. Every query grouped by the business concept it calculates, with customer values never in readable form.</p>
-        <ul><li>You get: how many ways your key concepts are calculated, by which teams, where they depart from policy, and which to settle first. The report is yours.</li></ul>
+        <p>Inside your own environment, under a read role you grant. Every query grouped by the business concept it calculates, with customer values never in readable form, which you can check yourself with the privacy test that comes with it. From your side: one administrator for the read role, and two or three conversations of an hour with the owners of the concepts. Who at Samture sees what, and from where, is agreed in writing before we start.</p>
+        <ul><li>You get: how many ways your key concepts are calculated, by which teams, where they depart from policy, and which to settle first. The report is yours, and useful even if you stop there.</li></ul>
       </div>
       <div class="fstep" style="--fc:var(--seafoam)">
         <span class="phase">03 · First domain live</span>
@@ -575,14 +561,12 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
     <h2>What people ask about this.</h2>
     <div class="faq">
       <details><summary>Do I need to clean up my data lake first?</summary><p>No. Your data stays where it is, old or new, sensitive or not. We start from the questions people already ask of it, find where one concept is counted in more than one way, and settle the meaning there. The legend comes first; if a clean-up is needed, the legend shows where.</p></details>
-      <details><summary>What does the agent test check?</summary><p>Whether your agent picks the wrong concept, calculates with a definition whose policy has been replaced, leans on a figure whose owner has left, or lets sensitive data slip into its answers. We ask it the same questions again and again, with fictitious customers planted among the data, and compare every answer with the meaning your policy sets down.</p></details>
-      <details><summary>What does it cost?</summary><p>Every step has a fixed price, agreed before it starts. It depends on how many concepts and platforms are in scope, so we go through it in the first conversation.</p></details>
+      <details><summary>What does it cost?</summary><p>Every step has a fixed price, agreed before it starts and set by how many concepts and platforms are in scope; we go through it in the first conversation.</p></details>
       <details><summary>Does Samture Answerable replace my platform's semantic layer?</summary><p>It fills it. Samture Answerable fills the semantic layer that your agents and the platform's own AI agents calculate with, from a register where each concept has a version, a policy and an owner.</p></details>
       <details><summary>Does the evidence record prove the answer is right?</summary><p>It proves what the answer rested on: which concept, which version, which policy, which owner, which query, and that the record has not changed since. Whether the answer is right in substance remains the judgement of the owner and the auditor.</p></details>
       <details><summary>Has this been proven at a customer?</summary><p>Not yet. It runs in our test environment on Snowflake, set up as a fictitious bank in the Emirates. The definition audit is where it meets your own data first, and what it finds is yours whether or not you continue.</p></details>
-      <details><summary>Is this only for banks?</summary><p>No. Banks are the worked example, because there the request is already in writing. The method is the same in every industry that runs on a modern data platform: financial services, the public sector, healthcare and life sciences, energy and utilities, telecom, retail, manufacturing and logistics, media and technology. Only the register differs, and which concepts you settle first.</p></details>
+      <details><summary>Is this only for banks?</summary><p>No. Banks are the worked example, because there the request is already in writing; the method is the same in every industry that runs on a modern data platform, and only the register differs.</p></details>
       <details><summary>Which platforms does it work with?</summary><p>The register is platform independent and built on open standards. Our first example runs on Snowflake; the same design fits Databricks or another environment, and one register can fill several platforms, so the meaning does not have to be built again when another one arrives.</p></details>
-      <details><summary>Can I see it working?</summary><p>Yes. We show it in our test environment on Snowflake, set up as a fictitious bank with test customers and a test policy: the agent's answers, the evidence records, and the script you can run yourself to check them. In production it runs in your own environment, with your own concepts and your own owners.</p></details>
     </div>
   </div>
 </section>
