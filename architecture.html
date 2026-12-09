@@ -272,7 +272,7 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
             <div class="chips">
               <span class="chip">knowledge graph</span><span class="chip">semantic APIs</span><span class="chip">multi-hop reasoning</span><span class="chip">grounded retrieval</span><span class="chip">linked regulation &amp; sector knowledge</span>
             </div>
-            <p class="note">W3C standards — RDF, OWL, SKOS, SPARQL — deliberately no property graphs, so meaning stays portable. No hallucinations: answers come only from verified facts. <a href="knowledge-graph.html" style="color:#0F6E74; text-decoration:underline; text-underline-offset:3px">What is a knowledge graph? Watch the film</a>.</p>
+            <p class="note">W3C standards — RDF, OWL, SKOS, SPARQL — deliberately no property graphs, so meaning stays portable. Answers come from modelled facts with the source attached, so an answer without one stands out. <a href="knowledge-graph.html" style="color:#0F6E74; text-decoration:underline; text-underline-offset:3px">What is a knowledge graph? Watch the film</a>.</p>
           </div>
           <div class="d-arrow" aria-hidden="true">▲<small>only governed, protected data becomes knowledge</small></div>
           <div class="d-layer l-trust">
@@ -310,22 +310,22 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
 
     <div class="stats">
       <div class="stat s-teal">
-        <span class="n">80<small>%</small></span>
+        <span class="n">95<small>%</small></span>
         <span class="l">fewer LLM tokens</span>
-        <span class="d">The model no longer digests your documents — it only formulates a query against the knowledge graph that holds your domain knowledge. The cost per query drops to a fraction.</span>
+        <span class="d">The model no longer digests your documents. It formulates a query against the knowledge graph that holds your domain knowledge, so the cost per question drops to a fraction.</span>
       </div>
       <div class="stat s-blue">
-        <span class="n">+25<small>%</small></span>
-        <span class="l">on top of your current accuracy</span>
-        <span class="d">A quarter more correct answers than your AI already achieves today — because answers come exclusively from verified, modelled facts, with hallucinated sources designed out.</span>
+        <span class="n">5<small>/5</small></span>
+        <span class="l">the same answer, every time</span>
+        <span class="d">Asked five times, the same question gave the same answer five times, because the answer comes from modelled facts and not from what the model happens to generate.</span>
       </div>
       <div class="stat s-violet">
-        <span class="n">75<small>%</small></span>
-        <span class="l">less manual tagging</span>
-        <span class="d">Meaning is modelled once in the ontology and reused everywhere, instead of re-labelled per project.</span>
+        <span class="n">99<small>%</small></span>
+        <span class="l">of statements traceable</span>
+        <span class="d">Almost every statement in an answer could be traced back to the facts it was given, so a reviewer can check it instead of trusting it.</span>
       </div>
     </div>
-    <p class="stats-note">Benchmarks as reported across our semantic-platform ecosystem; your numbers will be different, and establishing them for your landscape is precisely what the Decision Sprint does. One more thing fewer tokens buy: with data centres now measured in trillions of litres of water, a query that costs a fraction is also the responsible way to run AI at scale.</p>
+    <p class="stats-note">From our own measurement on our own work, explained on <a href="knowledge-graph.html" style="color:#0F6E74; text-decoration:underline; text-underline-offset:3px">What is a knowledge graph</a>. Your numbers will be different, and establishing them for your landscape is precisely what the Decision Sprint does. One more thing fewer tokens buy: with data centres now measured in trillions of litres of water, a query that costs a fraction is also the responsible way to run AI at scale.</p>
     <p class="midcta"><a href="contact.html">Walk through it with your own landscape →</a></p>
   </div>
 </section>
