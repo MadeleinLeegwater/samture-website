@@ -219,10 +219,15 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   <div class="wrap nav">
     <a href="index.html"><img src="/img/samture-logo.svg" alt="Samture — home"></a>
     <nav translate="no">
-      <a href="method.html">Method</a>
-      <a href="architecture.html">Architecture</a>
-      <a href="capability-index.html"><span translate="no">Capability Index</span></a>
-      <a href="engagements.html">Engagements</a>
+      <span class="has-sub">
+        <a href="method.html">How we work</a>
+        <span class="sub">
+          <a href="method.html">The method</a>
+          <a href="method.html#engagements">Engagements</a>
+          <a href="architecture.html">Architecture</a>
+          <a href="capability-index.html"><span translate="no">Capability Index</span></a>
+        </span>
+      </span>
       <span class="has-sub">
         <a href="solutions.html">Solutions</a>
         <span class="sub">
@@ -237,16 +242,16 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
           <a href="ai-test-bed.html">Secure AI test bed</a>
         </span>
       </span>
-      <a href="ecosystem.html">Ecosystem</a>
       <span class="has-sub">
         <a href="excellence-center.html" class="active"><span translate="no">Excellence Center</span></a>
         <span class="sub">
-          <a href="excellence-center.html">The Center</a>
+          <a href="excellence-center.html" class="active">The Center</a>
           <a href="academy.html">Academy</a>
+          <a href="excellence-center.html#partners">Partners</a>
           <a href="talent.html">Join the ecosystem</a>
         </span>
       </span>
-      <a href="news.html">News</a>
+      <a href="news.html">Insights</a>
       <a href="about.html">About</a>
       <a class="cta" href="contact.html">Begin a conversation</a>
     </nav>
@@ -270,19 +275,10 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   <div class="wrap">
     <p class="eyebrow">From fragmented knowledge to regional intelligence</p>
     <h2>Forty-five seconds on what has to be true first.</h2>
-    <p class="film-note">Knowledge across the Gulf is everywhere and connected to nothing. The answer was never a better model: it is the foundation underneath it — and the people building it.</p>
+    <p class="film-note">Knowledge across the Gulf is everywhere and connected to nothing, and then we ask AI to reason over it. What it cannot see, it invents. The answer was never a better model. It is the foundation underneath it, and the people building it.</p>
     <video class="film-video" controls preload="none" playsinline poster="samture-gcc-film-poster.jpg">
       <source src="samture-gcc-film.mp4" type="video/mp4">
     </video>
-  </div>
-</section>
-
-<section class="band-white">
-  <div class="wrap">
-    <p class="eyebrow">The problem, in four sentences</p>
-    <h2>What it cannot see, it invents.</h2>
-    <p class="prose">Knowledge across the Gulf is everywhere and connected to nothing. It sits in systems that were never built to speak to each other, in formats nobody agreed on, with no shared context between them. And then we ask AI to reason over it. What it cannot see, it invents.</p>
-    <p class="prose" style="margin-top:18px">The answer was never a better model. It is the foundation underneath it: knowledge that is connected, governed, and traceable to something real. Design that foundation properly once, and everything an organisation will ever want to do with AI can stand on it.</p>
   </div>
 </section>
 
@@ -305,35 +301,52 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
 <section class="band-white">
   <div class="wrap">
     <p class="eyebrow">Who builds it</p>
-    <h2>A certified building capacity for the region. No promises, no CVs.</h2>
-    <p class="prose">The<span translate="no">&nbsp;Excellence Center&nbsp;</span>is not an institute in the making. It is the combined building capacity of Samture and its delivery partners: some 250 builders, from architects to data specialists, who are working on foundations for organisations across the Gulf today.</p>
-    <p class="prose" style="margin-top:18px">What makes them one whole is not a logo but a standard. Every builder who works on a Samture foundation is measured against the Samture competence standard. That standard defines what the craft is: which roles there are, what each role is accountable for, and how a delivery team is put together. Samture designs the foundation and stands for it as a whole; the partners stand for their people.</p>
+    <h2>A certified building capacity for the region.</h2>
+    <p class="prose">The<span translate="no">&nbsp;Excellence Center&nbsp;</span>is the combined building capacity of Samture and its delivery partners: some 250 builders, from architects to data specialists, who are working on foundations for organisations across the Gulf today.</p>
+    <p class="prose" style="margin-top:18px">What makes them one whole is a standard. Every builder who works on a Samture foundation is measured against the Samture competence standard. That standard defines what the craft is: which roles there are, what each role is accountable for, and how a delivery team is put together. Samture designs the foundation and stands for it as a whole; the partners stand for their people.</p>
     <div class="cards c3" style="margin-top:36px">
       <div class="card c-teal"><span class="k">Samture</span><h3>Designs and answers for it</h3><p>The architecture, the standard, and the foundation as a whole.</p></div>
       <div class="card c-petrol"><span class="k">Certified partner teams</span><h3>Build the layers</h3><p>The knowledge graph, the governance, the connections, the security.</p></div>
-      <div class="card c-seafoam"><span class="k">The client</span><h3>Buys an outcome</h3><p>One engagement, one accountable party. A result at engagement level — not people by the day.</p></div>
+      <div class="card c-seafoam"><span class="k">The client</span><h3>Buys an outcome</h3><p>One engagement, one accountable party. A result at engagement level, not people by the day.</p></div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="partners">
   <div class="wrap">
-    <p class="eyebrow">Why we are growing</p>
-    <h2>The demand is larger than the capacity. So we accelerate.</h2>
-    <p class="prose">Every organisation in the region that takes AI seriously runs into the same wall: there are too few people who can build a foundation that can be trusted. Not too few who can call a model — too few who know what has to be true underneath it.</p>
-    <p class="prose" style="margin-top:18px">So we bring people in the region up to the standard, fast: builders from the partner organisations, and from January 2027 a first cohort entering through the Samture Academy. Both routes end at the same bar. Whoever clears it, builds.</p>
-    <p class="prose" style="margin-top:18px">The strength is in the mix. The Center is made of people who have done the miles, and of new talent the region itself brings forward. Experienced and young train each other: one brings what only years of building teach you, the other brings the questions that keep the craft sharp. That does not work as a course. It works as a community — people working on the same kind of foundation, seeing each other's work, and making each other better. What grows out of that is not a supplier. It is something the region holds in its own hands.</p>
+    <p class="eyebrow">The partners</p>
+    <h2>One counterpart, with specialist partners behind it.</h2>
+    <p class="prose">Samture is your contract party and your single counterpart. Some twelve specialist partners across Europe, the Gulf and Asia deliver under our architecture, our governance and our accountability, so you never manage a vendor per layer. The team is put together per engagement, following where its weight lies. One exception is deliberate: in the knowledge-graph layer, specialists work directly with your teams, because meaning can only be modelled with the people who own the work.</p>
+    <div class="cards c3" style="margin-top:36px">
+      <div class="card c-teal"><span class="k">Semantic and knowledge engineering</span><h3>Meaning, modelled to last</h3><p>Ontologists and knowledge-graph teams working in W3C standards (RDF, OWL, SKOS, SPARQL), so meaning stays portable and free of any one vendor.</p></div>
+      <div class="card c-petrol"><span class="k">Enterprise AI delivery</span><h3>Into production</h3><p>Build and integration teams that carry the architecture into production, at the scale an enterprise runs at.</p></div>
+      <div class="card c-seafoam"><span class="k">Sovereign infrastructure</span><h3>Data that stays put</h3><p>Edge and in-country compute specialists, for data that is not allowed to leave.</p></div>
+      <div class="card c-navy"><span class="k">Agentic AI and interfaces</span><h3>Answers with a source</h3><p>Agents, copilots and conversational AI grounded in the knowledge layer, model-agnostic, including Arabic models such as Jais and Falcon.</p></div>
+      <div class="card c-teal"><span class="k">Governance and compliance</span><h3>Designed in, not declared after</h3><p>Partners who advise on data governance, regulatory frameworks and audit readiness.</p></div>
+      <div class="card c-petrol"><span class="k">Pure specialists</span><h3>No resellers</h3><p>Every partner delivers one layer or expertise. Nobody in the ecosystem resells anyone else, so incentives stay clean.</p></div>
+    </div>
+    <p class="prose" style="margin-top:28px">Every partner earns its place. Before anyone touches client work, we run our own assessment on semantic depth, delivery discipline and regulatory fitness, with an NDA in place first. Not one of today's partners skipped it.</p>
   </div>
 </section>
 
 <section class="band-white">
   <div class="wrap">
+    <p class="eyebrow">Why we are growing</p>
+    <h2>The demand is larger than the capacity. So we accelerate.</h2>
+    <p class="prose">Every organisation in the region that takes AI seriously runs into the same wall: there are too few people who can build a foundation that can be trusted. Calling a model is not the hard part; knowing what has to be true underneath it is.</p>
+    <p class="prose" style="margin-top:18px">So we bring people in the region up to the standard, fast: builders from the partner organisations, and from January 2027 a first cohort entering through the Samture Academy. Both routes end at the same bar. Whoever clears it, builds.</p>
+    <p class="prose" style="margin-top:18px">The strength is in the mix: people who have done the miles and new talent the region brings forward, training each other as one community around the same kind of foundation. What grows out of that is something the region holds in its own hands.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <p class="eyebrow">Who this is for</p>
     <h2>Three doors, one standard.</h2>
     <div class="cards c3">
-      <div class="card c-teal"><span class="k">Organisations</span><h3>You want what gets built with AI to still stand in three years</h3><p>Every engagement begins with a structural assessment. Two minutes tells you where your foundation stands.</p><div class="actions" style="margin-top:18px"><a class="btn btn-solid" href="capability-index.html">The<span translate="no">&nbsp;Capability Index</span></a></div></div>
+      <div class="card c-teal"><span class="k">Organisations</span><h3>You want what gets built with AI to still stand in three years</h3><p>Every engagement begins with a structural assessment. Three minutes tell you where your foundation stands.</p><div class="actions" style="margin-top:18px"><a class="btn btn-solid" href="capability-index.html">The<span translate="no">&nbsp;Capability Index</span></a></div></div>
       <div class="card c-petrol"><span class="k">Builders and partners</span><h3>You already build, or you want to be measured against the standard</h3><p>We work with specialists who bring a formal background in semantics and hands-on delivery. Partner organisations: begin a conversation.</p><div class="actions" style="margin-top:18px"><a class="btn btn-ghost" href="talent.html">Talent</a><a class="btn btn-ghost" href="contact.html">Begin a conversation</a></div></div>
-      <div class="card c-seafoam"><span class="k">The<span translate="no">&nbsp;Samture Academy</span></span><h3>You want to learn to build this yourself, to the same standard</h3><p>The first cohort is being formed now. Small and personal, one cohort at a time, ending at the bar every builder here is measured against.</p><div class="actions" style="margin-top:18px"><a class="btn btn-ghost" href="academy.html">The<span translate="no">&nbsp;Academy</span></a></div></div>
+      <div class="card c-seafoam"><span class="k">The<span translate="no">&nbsp;Samture Academy</span></span><h3>You want to learn to build this yourself, to the same standard</h3><p>The founding cohort starts in early January 2027. Small and personal, one cohort at a time, ending at the bar every builder here is measured against.</p><div class="actions" style="margin-top:18px"><a class="btn btn-ghost" href="academy.html">The<span translate="no">&nbsp;Academy</span></a></div></div>
     </div>
   </div>
 </section>
