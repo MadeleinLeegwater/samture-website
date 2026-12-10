@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.318
+We asked our own assistant how many customers were flagged for enhanced review.
+
+00:00:05.368 --> 00:00:07.261
+Five times it said sixty-nine.
+
+00:00:07.311 --> 00:00:12.962
+It missed the definition under those words and counted every politically exposed person.
+
+00:00:13.012 --> 00:00:14.323
+Ten carried the flag:
+
+00:00:14.373 --> 00:00:16.590
+a monitoring alert, not PEP status.
+
+00:00:17.310 --> 00:00:20.830
+The answer named the concept it used, so we saw it at once.
+
+00:00:20.880 --> 00:00:23.250
+Otherwise that figure goes to the board.
+
+00:00:23.970 --> 00:00:28.826
+Your platform, Snowflake, Databricks or your own, records what the agent did.
+
+00:00:28.876 --> 00:00:31.120
+We record what the answer rested on.
+
+00:00:31.840 --> 00:00:35.108
+Before your agent goes live, we record its mandate:
+
+00:00:35.158 --> 00:00:42.980
+which policies, laws and jurisdictions, standards, systems and processes it answers to, each with a version and an owner.
+
+00:00:43.700 --> 00:00:45.784
+Then we test it like a new colleague:
+
+00:00:45.834 --> 00:00:50.340
+the same board question, again and again, against the answer your policy gives.
+
+00:00:51.060 --> 00:00:57.560
+From then on, each answer carries what it rested on, with a warning when a policy is replaced or an owner leaves.
+
+00:00:58.280 --> 00:01:01.432
+Customer details in that record become tokens.
+
+00:01:01.482 --> 00:01:03.520
+You hold the key, not Samture.
+
+00:01:04.240 --> 00:01:09.110
+The record stays in your own environment, and your auditor checks it without our software.
+
+00:01:09.830 --> 00:01:11.156
+Samture Answerable.
+
+00:01:11.206 --> 00:01:13.400
+AI answers you can account for.
