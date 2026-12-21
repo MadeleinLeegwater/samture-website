@@ -261,6 +261,41 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   .ladder-note { margin-top: 26px; font-size: 14.5px; color: var(--cloud-muted); max-width: 68ch; }
   .ladder-note b { color: var(--cloud); }
 
+  /* ————— 21 december 2026: vijf keer dezelfde vraag, en nu/straks ————— */
+  .five-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 32px; }
+  @media (max-width: 760px) { .five-grid { grid-template-columns: 1fr; } }
+  .five { background: #FFFFFF; border: 1px solid var(--line-paper); border-top: 3px solid rgba(26,26,46,.35); border-radius: 2px; padding: 26px 26px 24px; }
+  .five.goed { border-top-color: var(--teal); }
+  .five p { margin: 0; font-size: 15px; color: var(--ink-muted); }
+  .five .five-k { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .five .five-row { display: flex; gap: 10px; margin: 20px 0; }
+  .five .five-row i { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 15px; font-weight: 600; color: #FFFFFF; background: #1A1A2E; }
+  .five .five-row i:nth-child(2) { background: #45456B; } .five .five-row i:nth-child(3) { background: #0F6E74; }
+  .five .five-row i:nth-child(4) { background: #256B4D; } .five .five-row i.leeg { background: none; color: var(--ink-muted); border: 1.5px dashed rgba(26,26,46,.45); box-sizing: border-box; }
+  .five.goed .five-row i { background: var(--teal); color: var(--deep); }
+  .five .five-n { font-size: clamp(20px, 2.2vw, 25px); font-weight: 400; color: var(--ink); line-height: 1.3; margin-bottom: 10px; }
+  .five-note { margin: 24px 0 0; font-size: 15px; color: var(--ink-muted); max-width: 78ch; }
+  table.change { width: 100%; border-collapse: collapse; margin-top: 40px; font-size: 16px; line-height: 1.5; }
+  .change th, .change td { text-align: left; vertical-align: top; padding: 16px 22px 16px 0; border-top: 1px solid var(--line-dark); font-weight: 400; }
+  .change thead th, .change thead td { border-top: 0; font-size: 13px; color: var(--cloud-muted); padding-bottom: 12px; }
+  .change tbody th { font-weight: 600; width: 24%; } .change tbody td { color: var(--cloud-muted); width: 36%; }
+  .change tr > :last-child { padding-left: 22px; border-left: 2px solid var(--teal); background: var(--teal-soft); }
+  .change tbody tr > :last-child, .change thead tr > :last-child { color: var(--cloud); }
+  .change-note { margin: 28px 0 0; font-size: 15px; color: var(--cloud-muted); max-width: 78ch; }
+  .change-note a { color: var(--teal); text-underline-offset: 3px; }
+  @media (max-width: 760px) {
+    .change thead { display: none; } .change, .change tbody, .change tr, .change th, .change td { display: block; width: auto !important; }
+    .change tr { border-top: 1px solid var(--line-dark); padding: 18px 0; } .change th, .change td { border-top: 0; padding: 4px 0; }
+    .change td::before { content: attr(data-k); display: block; font-size: 12px; color: var(--cloud-muted); }
+    .change tr > :last-child { padding: 10px 14px; margin-top: 8px; }
+  }
+  .step ul { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid var(--line-dark); font-size: 14px; line-height: 1.5; color: var(--cloud-muted); }
+  .step ul li { padding: 0 0 8px 16px; position: relative; }
+  .step ul li::before { content: ""; position: absolute; left: 0; top: .55em; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+  .step p { flex: none; }
+  .disciplines .kan { display: block; color: var(--cloud); font-size: 16px; }
+  #insights { border-top: 1px solid var(--line-paper); }
+
   /* ————— founder ————— */
   .founder-grid { display: grid; grid-template-columns: minmax(260px, 4fr) 7fr; gap: clamp(36px, 6vw, 90px); align-items: start; }
   @media (max-width: 860px) { .founder-grid { grid-template-columns: 1fr; } }
@@ -442,61 +477,105 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
       <p class="eyebrow" style="opacity:1">Samture · AI architecture · Dubai</p>
       <h1 class="manifesto">
         <span class="line"><span class="dim">Most of what gets called AI strategy is really just vendor selection dressed up in framework language.</span></span>
-        <span class="line">What I do is different. I help organisations figure out what needs to be true before any of that technology can be trusted at scale.</span>
+        <span class="line">What we do is different. We help organisations figure out what needs to be true before any of that technology can be trusted at scale.</span>
         <span class="line"><span class="flip">It&rsquo;s usually the conversation that hasn&rsquo;t happened yet.</span></span>
       </h1>
       <p class="thesis">From strategy to trusted production</p>
-      <p class="byline">Madelein Leegwater, founder</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="#index">Test your foundation</a>
-        <a class="btn btn-ghost" href="#work">See what we build</a>
+        <a class="btn btn-ghost" href="#change">See what changes</a>
       </div>
     </div>
   </div>
 </div>
+
+<section class="on-paper" id="five">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">What we see</p>
+      <h2>We asked an AI assistant the same question five times.</h2>
+    </div>
+    <div class="five-grid reveal">
+      <div class="five">
+        <p class="five-k">Searching through the documents</p>
+        <p class="five-row" aria-hidden="true"><i>A</i><i>B</i><i>C</i><i>D</i><i class="leeg">?</i></p>
+        <p class="five-n">Five different outcomes</p>
+        <p>Four times it came back with something different, and once with nothing at all. The answers did not show what was missing.</p>
+      </div>
+      <div class="five goed">
+        <p class="five-k">Working from connected facts</p>
+        <p class="five-row" aria-hidden="true"><i>A</i><i>A</i><i>A</i><i>A</i><i>A</i></p>
+        <p class="five-n">One answer, every time</p>
+        <p>Five times out of five the same answer, drawn from facts that each carry their source.</p>
+      </div>
+    </div>
+    <p class="five-note reveal">Our own small test, on our own files. Most AI stays a trial for this reason: as long as nobody can check an answer, no director will put their name under it.</p>
+  </div>
+</section>
+
+<section id="change">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">What changes</p>
+      <h2>From five versions to one answer you can check.</h2>
+      <p class="lede" style="color: var(--cloud-muted)">We build one shared dictionary for all your systems and all your AI. The systems stay where they are, and so does the data.</p>
+    </div>
+    <table class="change reveal">
+      <thead><tr><td></td><th scope="col">Today, in many organisations</th><th scope="col">On a knowledge foundation</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">One question</th><td data-k="Today">A different figure from each department</td><td data-k="On the foundation">One answer, with its source and its date</td></tr>
+        <tr><th scope="row">A definition</th><td data-k="Today">Lives in reports and in people&rsquo;s heads</td><td data-k="On the foundation">Written down once, with a named owner</td></tr>
+        <tr><th scope="row">An audit question</th><td data-k="Today">Weeks of searching through files and mail</td><td data-k="On the foundation">The trail is already there, and you can open it</td></tr>
+        <tr><th scope="row">A rule that changes</th><td data-k="Today">Adjusted tool by tool, and one is forgotten</td><td data-k="On the foundation">Changed in one place, and it applies everywhere</td></tr>
+        <tr><th scope="row">An expert who leaves</th><td data-k="Today">Takes the reasons behind decisions along</td><td data-k="On the foundation">The reasons stay, connected to the decision</td></tr>
+      </tbody>
+    </table>
+    <p class="change-note reveal">A family moving from Dubai to Sharjah deals with seven offices, each with its own form. On a shared foundation that becomes one plan, in the right order. <a href="connected-public-services.html">See the demonstration, on illustrative data</a></p>
+  </div>
+</section>
 
 <section class="on-paper" id="answerable">
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">Samture Answerable</p>
       <h2>AI answers you can account for.</h2>
-      <p class="lede">For banks and other organisations whose AI agents already answer questions from their data. We first test whether an agent can be led to the wrong meaning. After that, every answer carries an evidence record that your auditor can check away from the platform.</p>
+      <p class="lede">The quick way in, for banks and other organisations whose dashboards or AI agents already answer from a data platform. It starts with a conversation of 30 minutes and a definition audit at a fixed price, which asks for one administrator and two or three conversations of an hour. Your data stays where it is, and there is no large clean-up first. Once it runs, every answer carries an evidence record that your auditor can check away from the platform.</p>
       <div class="actions" style="margin-top:28px"><a class="btn btn-solid" href="answerable.html">See Samture Answerable</a><a class="btn btn-ghost" style="color:#131320;border-color:rgba(19,19,32,.35)" href="answerable-self-test.html">Test one figure yourself</a></div>
     </div>
   </div>
 </section>
 
-<section id="film-gcc">
+<section id="engage">
   <div class="wrap">
     <div class="reveal">
-      <p class="eyebrow">From fragmented knowledge to regional intelligence</p>
-      <h2>What has to be true before AI can be trusted — in 45 seconds.</h2>
-      <p class="film-note">Knowledge across the Gulf is everywhere and connected to nothing. The answer was never a better model: it is the foundation underneath it — and the people building it.</p>
-      <div class="film-frame">
-        <video class="film-video" controls preload="none" playsinline poster="samture-gcc-film-poster.jpg">
-          <source src="samture-gcc-film.mp4" type="video/mp4">
-        </video>
+      <p class="eyebrow">For complex environments</p>
+      <h2>A decision in four weeks, and a path for three years.</h2>
+      <p class="lede" style="color: var(--cloud-muted)">With many systems, several departments or companies and strict rules, a Decision Sprint is the better start. Together we work out what comes first, how it is rolled out and what has to be done. After every step, you decide whether to continue.</p>
+    </div>
+    <div class="ladder reveal">
+      <div class="step">
+        <span class="phase">Step one · 4 weeks</span>
+        <h3>Decision Sprint</h3>
+        <span class="meta">An evidenced executive decision</span>
+        <p>You know whether to go ahead, what comes first and what the next three years look like.</p>
+        <ul><li>A go or prepare decision, with the evidence</li><li>A three-year path: year one in detail, years two and three in outline, reviewed every year</li><li>A demonstrator on your own processes and data</li><li>A register of key definitions, each with an owner</li><li>The architecture, and a build plan your teams can start on</li><li>An overview of reports and tools that do double work</li></ul>
       </div>
-      <div class="actions" style="margin-top:28px"><a class="btn btn-ghost" href="excellence-center.html">Who builds it — the<span translate="no">&nbsp;Excellence Center</span></a></div>
+      <div class="step">
+        <span class="phase">Step two · 6 weeks</span>
+        <h3>Cornerstone Sprint</h3>
+        <span class="meta">The first production-grade build</span>
+        <p>One use case works, on your own data and with your own people.</p>
+        <ul><li>A working foundation for the chosen area</li><li>Every answer traceable to its source</li><li>Security and rules built in from the first day</li><li>A handover, so it is clear who runs it</li></ul>
+      </div>
+      <div class="step">
+        <span class="phase">Step three</span>
+        <h3>Scale</h3>
+        <span class="meta">Area by area</span>
+        <p>The next area starts from what is already there.</p>
+        <ul><li>The same foundation, extended to other areas or sites</li><li>Your own people trained to keep it running</li><li>Redundant tools retired, at your pace</li></ul>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="on-paper" id="confidence">
-  <div class="wrap dc-grid">
-    <div class="reveal">
-      <p class="eyebrow">What we deliver</p>
-      <h2>A decision you can defend in front of your board.</h2>
-      <p class="lede">Models, graphs and platforms are components, and components are everywhere. What boards lack is certainty. After four weeks of working together, your executive team can answer five questions with evidence rather than opinion.</p>
-      <p class="dc-note">We call that Decision Confidence, and it is the deliverable of everything Samture does. I learned the weight of it in banking, where trust is not a value statement. It is a licence condition.</p>
-    </div>
-    <ol class="questions reveal">
-      <li>Is this use case responsible — for us, here, now?</li>
-      <li>Are we technically ready to run it in production?</li>
-      <li>Is the organisation ready to own it?</li>
-      <li>Where should we begin?</li>
-      <li>What will create the highest business value?</li>
-    </ol>
+    <p class="ladder-note reveal">Sprint fees are credited in full against the implementation phase that follows. <a href="method.html#engagements" style="color:inherit;text-decoration:underline;text-underline-offset:3px">How engagements work</a></p>
   </div>
 </section>
 
@@ -515,28 +594,18 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   </div>
 </section>
 
-<section class="on-paper patterns" id="patterns">
-  <div class="wrap">
+<section class="on-paper" id="overlap">
+  <div class="wrap dc-grid">
     <div class="reveal">
-      <p class="eyebrow">Solutions</p>
-      <h2>What it looks like in practice.</h2>
-      <p class="lede">Each solution has a short film and a working demonstration on illustrative data. They rest on the same architecture, so what you see in one carries over to the next.</p>
+      <p class="eyebrow">What else it brings</p>
+      <h2>You see which reports and tools do the same work twice.</h2>
+      <p class="lede">Today every department and every system builds its own piece of meaning, rules and access. Once those are built properly in one place, not every tool has to carry them any more. We show where that is, and you decide what goes and when.</p>
     </div>
-    <div class="pat-grid reveal">
-      <a class="pat" href="banking.html"><span class="ind">Banking · Conventional and Islamic</span><h3>Banking Knowledge Foundation</h3>
-        <p>The rules, reasons and rulings of a bank, held as knowledge that stays when experienced people move on.</p><span class="more">See the solution &rarr;</span></a>
-      <a class="pat" href="financial-crime.html"><span class="ind">Banking · Fraud and money laundering</span><h3>One case, inside limits</h3>
-        <p>A business customer pays AED 480,000 to a supplier account from a fake e-mail, and within the hour the money moves through three mule accounts.</p><span class="more">See the solution &rarr;</span></a>
-      <a class="pat" href="smart-city.html"><span class="ind">Smart cities · Infrastructure</span><h3>Smart City Federated Twin</h3>
-        <p>From separate digital twins to one investment picture for roads, bridges, drainage and growth.</p><span class="more">See the solution &rarr;</span></a>
-      <a class="pat" href="connected-public-services.html"><span class="ind">Government · Connected services</span><h3>Moving home, across agencies</h3>
-        <p>A family moving from Dubai to Sharjah deals with two landlords and seven offices. The foundation lets those offices work from the same meaning.</p><span class="more">See the solution &rarr;</span></a>
-      <a class="pat" href="ai-governance-register.html"><span class="ind">Government · AI governance</span><h3>The AI register that checks itself</h3>
-        <p>Eight AI systems, the six principles of the UAE AI Charter, and a register that shows with evidence where each system meets them and where it falls short.</p><span class="more">See the solution &rarr;</span></a>
-      <a class="pat" href="ai-test-bed.html"><span class="ind">Government · Data sandbox</span><h3>The secure test bed</h3>
-        <p>Your legal team needs months to approve one data extract, and once it leaves, it cannot be called back.</p><span class="more">See the solution &rarr;</span></a>
-    </div>
-    <p class="pat-note reveal">New to knowledge graphs? <a href="knowledge-graph.html" style="color:#128B89;font-weight:600;text-decoration:none">Start with the film What is a knowledge graph</a>, under three minutes. Or <a href="solutions.html" style="color:#128B89;font-weight:600;text-decoration:none">see all solutions</a>.</p>
+    <ol class="questions reveal">
+      <li>How many versions of the same figure go round?</li>
+      <li>Which links between systems does the foundation make unnecessary?</li>
+      <li>Which tools mainly exist to keep their own definitions up to date?</li>
+    </ol>
   </div>
 </section>
 
@@ -566,13 +635,54 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
       </div>
     </div>
     <ul class="disciplines reveal">
-      <li>Strategic AI Architecture DesignThe structure within which AI can function sustainably. Always the starting point.</li>
-      <li>AI &amp; Knowledge Graph ImplementationData becomes connected, contextual knowledge — systems that understand how things relate.</li>
-      <li>Data Governance &amp; ComplianceAuditable and traceable by design, not as an afterthought.</li>
-      <li>Encrypted Trust EngineSensitive data encrypted end-to-end, pseudonymised where context demands. Keys stay with you.</li>
-      <li>Sovereign AI InfrastructureEdge-first systems that respect where data belongs.</li>
-      <li>Ecosystem OrchestrationTechnology partners and institutions coordinated as one coherent whole.</li>
+      <li><span class="kan">Know where to start</span>Strategic AI Architecture Design</li>
+      <li><span class="kan">Get one answer everywhere</span>AI &amp; Knowledge Graph Implementation</li>
+      <li><span class="kan">Show an auditor how it was reached</span>Data Governance &amp; Compliance</li>
+      <li><span class="kan">Keep your data protected, with the keys in your hands</span>Encrypted Trust Engine</li>
+      <li><span class="kan">Decide where your data lives</span>Sovereign AI Infrastructure</li>
+      <li><span class="kan">Deal with one party</span>Ecosystem Orchestration</li>
     </ul>
+  </div>
+</section>
+
+<section class="on-paper patterns" id="patterns">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Solutions</p>
+      <h2>What it looks like in practice.</h2>
+      <p class="lede">Each solution has a short film and a working demonstration on illustrative data. They rest on the same architecture, so what you see in one carries over to the next.</p>
+    </div>
+    <div class="pat-grid reveal">
+      <a class="pat" href="banking.html"><span class="ind">Banking · Conventional and Islamic</span><h3>Banking Knowledge Foundation</h3>
+        <p>The rules, reasons and rulings of a bank, held as knowledge that stays when experienced people move on.</p><span class="more">See the solution &rarr;</span></a>
+      <a class="pat" href="financial-crime.html"><span class="ind">Banking · Fraud and money laundering</span><h3>One case, inside limits</h3>
+        <p>A business customer pays AED 480,000 to a supplier account from a fake e-mail, and within the hour the money moves through three mule accounts.</p><span class="more">See the solution &rarr;</span></a>
+      <a class="pat" href="smart-city.html"><span class="ind">Smart cities · Infrastructure</span><h3>Smart City Federated Twin</h3>
+        <p>From separate digital twins to one investment picture for roads, bridges, drainage and growth.</p><span class="more">See the solution &rarr;</span></a>
+      <a class="pat" href="connected-public-services.html"><span class="ind">Government · Connected services</span><h3>Moving home, across agencies</h3>
+        <p>A family moving from Dubai to Sharjah deals with two landlords and seven offices. The foundation lets those offices work from the same meaning.</p><span class="more">See the solution &rarr;</span></a>
+      <a class="pat" href="ai-governance-register.html"><span class="ind">Government · AI governance</span><h3>The AI register that checks itself</h3>
+        <p>Eight AI systems, the six principles of the UAE AI Charter, and a register that shows with evidence where each system meets them and where it falls short.</p><span class="more">See the solution &rarr;</span></a>
+      <a class="pat" href="ai-test-bed.html"><span class="ind">Government · Data sandbox</span><h3>The secure test bed</h3>
+        <p>Your legal team needs months to approve one data extract, and once it leaves, it cannot be called back.</p><span class="more">See the solution &rarr;</span></a>
+    </div>
+    <p class="pat-note reveal">New to knowledge graphs? <a href="knowledge-graph.html" style="color:#128B89;font-weight:600;text-decoration:none">Start with the film What is a knowledge graph</a>, under three minutes. Or <a href="solutions.html" style="color:#128B89;font-weight:600;text-decoration:none">see all solutions</a>.</p>
+  </div>
+</section>
+
+<section id="film-gcc">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">From fragmented knowledge to regional intelligence</p>
+      <h2>What has to be true before AI can be trusted — in 45 seconds.</h2>
+      <p class="film-note">Knowledge across the Gulf is everywhere and connected to nothing. The answer was never a better model: it is the foundation underneath it — and the people building it.</p>
+      <div class="film-frame">
+        <video class="film-video" controls preload="none" playsinline poster="samture-gcc-film-poster.jpg">
+          <source src="samture-gcc-film.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="actions" style="margin-top:28px"><a class="btn btn-ghost" href="excellence-center.html">Who builds it — the<span translate="no">&nbsp;Excellence Center</span></a></div>
+    </div>
   </div>
 </section>
 
@@ -595,34 +705,14 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
   </div>
 </section>
 
-<section id="engage">
+<section id="ecosystem">
   <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow" translate="no">Engagements</p>
-      <h2>Every step is built to reach production.</h2>
-      <p class="lede" style="color: var(--cloud-muted)">Each engagement is scoped to reach production, and each one funds the next.</p>
+    <div class="reveal" style="max-width: 780px">
+      <p class="eyebrow">The ecosystem</p>
+      <h2>An ecosystem built to scale with the work.</h2>
+      <p class="lede" style="color: var(--cloud-muted)">Behind every engagement stands an ecosystem of around 18 specialist partners across Europe, the Gulf and Asia: ontologists, knowledge-graph teams, enterprise delivery, sovereign infrastructure and agentic AI. They are specialists with their own name in their field, and they work with us under one architecture.</p>
+      <div class="actions" style="margin-top:28px"><a class="btn btn-ghost" href="excellence-center.html">Who builds it — the<span translate="no">&nbsp;Excellence Center</span></a><a class="btn btn-ghost" href="excellence-center.html#partners">The ecosystem</a></div>
     </div>
-    <div class="ladder reveal">
-      <div class="step">
-        <span class="phase">Step one · 4 weeks</span>
-        <h3>Decision Sprint</h3>
-        <span class="meta">An evidenced executive decision</span>
-        <p>The<span translate="no">&nbsp;Capability Index&nbsp;</span>applied to your organisation, your data and one candidate use case. You receive a go or a prepare, with the architecture decisions and a build plan your teams can start on.</p>
-      </div>
-      <div class="step">
-        <span class="phase">Step two · 6 weeks</span>
-        <h3>Cornerstone Sprint</h3>
-        <span class="meta">The first production-grade build</span>
-        <p>The first controlled implementation, with every answer traceable to its source. It becomes the reference for everything that follows.</p>
-      </div>
-      <div class="step">
-        <span class="phase">Step three</span>
-        <h3>Scale</h3>
-        <span class="meta">The engine runs the enterprise</span>
-        <p>The proven architecture extends across domains and departments, with governance, semantics and security travelling with it.</p>
-      </div>
-    </div>
-    <p class="ladder-note reveal">Sprint fees are credited in full against the implementation phase that follows. <a href="method.html#engagements" style="color:inherit;text-decoration:underline;text-underline-offset:3px">How engagements work</a></p>
   </div>
 </section>
 
@@ -638,7 +728,7 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
         &ldquo;She has a rare talent for combining strategic vision with the ability to bring people, partnerships, and ecosystems together around meaningful innovation.&rdquo;
         <footer>Walter Pijls &middot; CEO, Brightlands Smart Services Campus</footer>
       </blockquote>
-      <p class="founder-bio">I have spent 25 years building and running the systems organisations depend on, in banking, healthcare, logistics and technology, on both the client side and the delivery side. Every Samture engagement has one accountable lead from the first assessment to production, so you always know who is responsible for the result. <a href="about.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">More about Samture</a></p>
+      <p class="founder-bio">Madelein Leegwater has spent 25 years building and running the systems organisations depend on, in banking, healthcare, logistics and technology, on both the client side and the delivery side. Every Samture engagement has one accountable lead from the first assessment to production, so you always know who is responsible for the result. <a href="about.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">More about Samture</a></p>
       <a class="media-card" href="https://www.youtube.com/watch?v=PjmGxq1HHJU&t=0s" target="_blank" rel="noopener">
         <span class="media-thumb">
           <img loading="lazy" decoding="async" src="/img/from-the-edge-podcast.jpg" alt="Madelein Leegwater in the From the Edge podcast studio">
@@ -647,20 +737,9 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
         <span class="media-text">
           <span class="media-eyebrow">From the Edge · with Nicole Anderson, CEO of Redsand</span>
           <span class="media-title">Fix your data or fail at AI</span>
-          <span class="media-sub">Rather hear me think than read about it? 42 minutes on why AI only works if your data does. Watch on YouTube.</span>
+          <span class="media-sub">Rather listen than read? 42 minutes on why AI only works if your data does. Watch on YouTube.</span>
         </span>
       </a>
-    </div>
-  </div>
-</section>
-
-<section id="ecosystem">
-  <div class="wrap">
-    <div class="reveal" style="max-width: 780px">
-      <p class="eyebrow">The ecosystem</p>
-      <h2>An ecosystem built to scale with the work.</h2>
-      <p class="lede" style="color: var(--cloud-muted)">Behind every engagement stands a vetted ecosystem of around 18 specialist partners across Europe, the Gulf and Asia: ontologists, knowledge-graph teams, enterprise delivery, sovereign infrastructure and agentic AI. Every partner passes our own assessment before it touches client work.</p>
-      <div class="actions" style="margin-top:28px"><a class="btn btn-ghost" href="excellence-center.html">Who builds it — the<span translate="no">&nbsp;Excellence Center</span></a><a class="btn btn-ghost" href="excellence-center.html#partners">The ecosystem</a></div>
     </div>
   </div>
 </section>
@@ -670,7 +749,7 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
     <div class="reveal">
       <p class="eyebrow">Insights</p>
       <h2>Thinking that holds up in the boardroom.</h2>
-      <p class="lede">There is no content calendar here. I publish when I have a position worth defending, and I write every word myself.</p>
+      <p class="lede">There is no content calendar here. We publish when we have a position worth defending.</p>
     </div>
     <div class="insights reveal">
       <a class="insight" href="insights/the-meaning-in-the-middle.html">
@@ -786,7 +865,7 @@ try{var c=(q.match(/[?&]utm_(source|campaign)=[^&]*/g)||[]).join("&").replace(/^
     document.getElementById("count").textContent = n;
     const v = document.getElementById("verdict");
     if (n === 0) v.innerHTML = "Every organisation starts somewhere. The Index is not a maturity score. It shows where to begin, and in which order — which is exactly the work of a Decision Sprint.";
-    else if (n === 8) v.innerHTML = "All eight? Then you are either exceptional, or due an independent second opinion. Both are conversations I would genuinely enjoy.";
+    else if (n === 8) v.innerHTML = "All eight? Then you are either exceptional, or due an independent second opinion. Both are conversations we would genuinely enjoy.";
     else v.innerHTML = "Confident in " + n + " of 8. The other " + (8 - n) + " " + (8 - n === 1 ? "is" : "are") + " exactly what a Decision Sprint resolves — in four weeks, with evidence.";
   
     const mail = document.getElementById("mailres");
