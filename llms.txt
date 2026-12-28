@@ -30,6 +30,7 @@ Samture works with organisations in regulated sectors: financial services, gover
 ## Insights
 
 - [Samture adds AI governance and runtime control to its foundation for trusted AI in the UAE](https://samture.com/news/ai-governance-and-runtime-control.html): One place to see which AI systems an organisation runs, set the rules they must follow, check them while they work, and show the evidence.
+- [Marking Its Own Homework](https://samture.com/insights/marking-its-own-homework.html): Whoever builds or sells an AI system often approves it too. Who should give that verdict, what the DIFC now requires, and how Europe and New York differ.
 - [The Meaning in the Middle](https://samture.com/insights/the-meaning-in-the-middle.html): Finance and risk bring two numbers for the same thing, and both are right. An AI agent simply picks one. Who owns what the words in your figures mean.
 - [What the Answer Rested On](https://samture.com/insights/what-the-answer-rested-on.html): AI assistants quote figures in board meetings, and most organisations cannot show what a figure rested on. Why the risk is invisible, and Samture Answerable.
 - [Was It the AI?](https://samture.com/insights/was-it-the-ai.html): On Friday the 13th Microsoft 365 went quiet and US flights were grounded. Both times the first question was: was it the AI? What lies beneath.
